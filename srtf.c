@@ -32,8 +32,8 @@ printf(" Nombre (ej. P%d): ", i+1);
 scanf("%19s", nombre[i]);
 printf(" Tiempo de llegada (TL): ");
 scanf("%d", &llegada[i]);
-
-
+printf(" Rafaga de CPU (R): ");
+scanf("%d", &rafaga[i]);
 }
 
 
